@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+    <div class="max-w-md mt-10 rounded-xl p-6 mx-auto flex items-center justify-center bg-white">
+        <h2 class="text-xl font-bold mb-6">Loan Application</h2>
+
+    <form id="loanForm">
+        <div>
+            <label class="text-sm font-medium">Credit Score</label>
+            <input type="text" id="score" class="px-4 py-2 rounded-lg w-full bg-gray-200">
+        </div>
+
+        <div>
+            <label class="text-sm font-medium">Amount to be borrowed</label>
+            <input type="text" id="amount" class="px-4 py-2 rounded-lg w-full bg-gray-200">
+        </div>
+        <button class="w-full bg-green-600 text-white font-semibold py-2 px-4 rounded-lg mt-2">Submit</button>
+        <p id="display"></p>
+    </form>    
+    </div>
+    <script src="condition.js"></script>
+</body>
+</html>
